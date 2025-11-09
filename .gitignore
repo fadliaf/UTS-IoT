@@ -1,0 +1,32 @@
+# Flutter / Dart
+.build/
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-android-tmp
+ios/Flutter/Flutter.framework
+pubspec.lock
+
+# Android
+android/.gradle/
+android/app/build/
+*.keystore
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Node / backend
+node_modules/
+npm-debug.log
+.env
+
+# Arduino / build artifacts
+*.hex
+*.bin
+*.elf
+
+# Misc
+.DS_Store
+*.log
